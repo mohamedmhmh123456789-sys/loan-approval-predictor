@@ -50,4 +50,4 @@ pip install -r requirements.txt
 jupyter notebook loan_approval_predictor.ipynb
 ```
 
-The first cell reads the CSV from a path on my own machine. Point it at your copy of the Kaggle Loan Prediction dataset (`train_u6lujuX_CVtuZ9i.csv`); the data is not redistributed here. Every cell runs top to bottom after that, and the outputs are saved in the notebook.
+The first cell reads `train_u6lujuX_CVtuZ9i.csv` from the notebook's own folder. That CSV is not in this repo: it is the training file from the Kaggle Loan Prediction Problem dataset, so download it and drop it next to the notebook. Every cell runs top to bottom after that, and the outputs are saved in the notebook.
