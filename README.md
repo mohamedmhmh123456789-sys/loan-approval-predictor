@@ -2,6 +2,8 @@
 
 A logistic regression model that predicts whether a loan application will be approved, built on the 614-application loan prediction dataset.
 
+**Team project.** The loan approval work was done by a team of three. This repository holds the notebook as I worked on it, and the write-up below describes what it does. The team's deployed version is at https://loan-predictor-team.vercel.app/.
+
 The interesting result is not the 85% accuracy. It is that the model misses almost half of the rejections, and that is the failure a lender would actually care about.
 
 ## The data
